@@ -1,0 +1,9 @@
+{
+  "name": "playtogether",
+  "version": "2.0.0",
+  "private": true,
+  "description": "A multiplayer 2D game platform with four playable game prototypes",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"express": "^4.21.2", "socket.io": "^4.8.1"}
+}
